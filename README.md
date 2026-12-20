@@ -29,8 +29,8 @@
 You need [Node.js 20+](https://nodejs.org/) and [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
 ```bash
-git clone https://github.com/KamalasankariS/Confido-Deduction-Recovery-Project.git
-cd Confido-Deduction-Recovery-Project
+git clone https://github.com/KamalasankariS/ClawBack.git
+cd Clawback
 ./start.sh
 ```
 
